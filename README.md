@@ -6,6 +6,7 @@ One Windows installer for the editor's own AI apps. Tick the apps you want, then
 - **VectorAI**: vector design
 - **WordAI**: documents
 - **EffectAI**: motion graphics and effects
+- **GridAI**: spreadsheets
 
 ## Install
 
